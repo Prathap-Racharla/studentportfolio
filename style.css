@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 40px 25px;
+    background-color: #111;
+    color: white;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile h1 {
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.profile p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 30px 0;
+}
+
+
+/* ================= NAVIGATION ================= */
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #bbb;
+    padding: 12px 15px;
+    display: block;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #222;
+}
+
+nav a.active {
+    color: white;
+    background-color: #333;
+    border-left: 4px solid white;
+}
+
+
+/* ================= SOCIAL ================= */
+
+.social {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+    right: 25px;
+}
+
+.social hr {
+    margin-bottom: 20px;
+}
+
+.social a {
+    text-decoration: none;
+    color: #aaa;
+    margin-right: 12px;
+    font-size: 14px;
+}
+
+.social a:hover {
+    color: white;
+}
+
+
+/* ================= HOME ================= */
+
+.home-content {
+    margin-left: 240px;
+    min-height: 100vh;
+    padding: 60px;
+}
+
+.hero {
+    min-height: calc(100vh - 120px);
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 60px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.greeting {
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    margin-bottom: 5px;
+}
+
+.hero-text h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.intro {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-right: 10px;
+    border: 1px solid #111;
+    color: #111;
+}
+
+.hero-buttons a:hover {
+    background-color: #111;
+    color: white;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 350px;
+    object-fit:cover;
+    border-radius: 1000000000px;
+}
